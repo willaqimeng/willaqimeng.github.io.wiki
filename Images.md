@@ -17,3 +17,10 @@
 ![locker](https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/968c09d3-509a-49b0-a690-f838dcbb21d3)
 ![candy](https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/a4e2d435-2f57-4478-bf4b-796eeb496861)
 
+<img width="1732" alt="wine" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/dc7dd530-1cbb-452d-bbb6-6025abd83b59">
+<img width="1778" alt="wine 2" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/77668361-c145-494a-a63e-e97403bd8644">
+<img width="1562" alt="hallway" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/d3ad019e-7a8d-4807-8398-6420dbacc5c4">
+<img width="1279" alt="darkroom" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/854953a0-ab1a-4464-ad11-340923c58ea3">
+<img width="1640" alt="outside" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/6d32b1df-9739-4068-a3a5-03a464ca9f50">
+<img width="1209" alt="cards" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/c19c8fcb-2c20-4e8a-bc30-dffe2423f034">
+<img width="990" alt="satan" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/678683dd-7d49-438b-9a12-4068da6e2631">
