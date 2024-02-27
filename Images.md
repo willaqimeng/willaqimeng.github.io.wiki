@@ -22,3 +22,6 @@
 <img width="1640" alt="outside" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/6d32b1df-9739-4068-a3a5-03a464ca9f50">
 <img width="1209" alt="cards" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/c19c8fcb-2c20-4e8a-bc30-dffe2423f034">
 <img width="990" alt="satan" src="https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/678683dd-7d49-438b-9a12-4068da6e2631">
+
+![eucalyptus](https://github.com/willaqimeng/willaqimeng.github.io/assets/71533440/1e68633d-3373-489a-97f9-6faacb9ec0e0)
+
